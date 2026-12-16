@@ -3,6 +3,12 @@
 * Local macOS 27.2.1 install, R 4.6.2
 * Local macOS 27.2.1 install, R 4.6.2, with `_R_CHECK_DEPENDS_ONLY_=true` (only Depends/Imports available)
 * win-builder, R-devel (2026-12-15 r91103 ucrt)
+* GitHub Actions:
+  * macos-latest,   r: 'release'
+  * windows-latest, r: 'release'
+  * ubuntu-latest,  r: 'devel', http-user-agent: 'release'
+  * ubuntu-latest,  r: 'release'
+  * ubuntu-latest,  r: 'oldrel-1'
 
 ## R CMD check results
 
