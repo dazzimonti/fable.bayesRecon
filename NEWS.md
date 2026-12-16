@@ -1,3 +1,7 @@
+# fable.bayesRecon 0.2.2
+
+* Examples and vignette are now only run when the required suggested packages (`fable`, `fable.intermittent`, `ggplot2`, `scales`) are installed. This fixes failures in CRAN reverse-dependency checks (#12, thanks to @mitchelloharawild).
+
 # fable.bayesRecon 0.2.1
 
 * Updated dependency from `fable.intermittent`. 

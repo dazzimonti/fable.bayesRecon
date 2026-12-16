@@ -9,7 +9,11 @@ vignette: >
 ---
 
 ```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
+# Only evaluate chunks if all suggested packages used here are available
+pkgs_ok <- all(vapply(c("fable", "ggplot2", "scales"), requireNamespace,
+                      logical(1), quietly = TRUE))
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE,
+                      eval = pkgs_ok)
 options(tibble.width = Inf, knitr.kable.NA = "")
 
 # Helper to render fabletools tables as HTML-safe kable

@@ -45,6 +45,7 @@ Reconciliation is performed when \code{forecast()} is called on the resulting mo
 Marginal reconciled forecasts follow a Student-t distribution.
 }
 \examples{
+\dontshow{if (requireNamespace("fable", quietly = TRUE)) withAutoprint(\{ # examplesIf}
 library(fable)
 library(fabletools)
 library(tsibble)
@@ -62,7 +63,7 @@ reconcile(recon = bayesRecon_t(base))
 fc <- forecast(fit, h = "2 years")
 fc
 
-
+\dontshow{\}) # examplesIf}
 }
 \references{
 Carrara, C., Azzimonti, D., Corani, G., Zambon, L. (2026).
