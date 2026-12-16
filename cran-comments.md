@@ -1,26 +1,20 @@
 ## Test Environments
 
-* Local MacOS 26.6.2 install, R 4.6.1
-* macos-latest,   r: 'release'
-* windows-latest, r: 'release'
-* ubuntu-latest,   r: 'devel', http-user-agent: 'release'
-* ubuntu-latest,   r: 'release'
-* ubuntu-latest,   r: 'oldrel-1'
+* Local macOS 27.2.1 install, R 4.6.2
+* Local macOS 27.2.1 install, R 4.6.2, with `_R_CHECK_DEPENDS_ONLY_=true` (only Depends/Imports available)
+* win-builder, R-devel (2026-12-15 r91103 ucrt)
 
 ## R CMD check results
-
-── R CMD check results ─────────────────────────────────────────────────────────────────────── fable.bayesRecon 0.2.1 ────
-Duration: 1m 47.9s
 
 0 errors ✔ | 0 warnings ✔ | 0 notes ✔
 
 
-## Resubmission
+## Submission
 
-This is a patch new version of a package already on CRAN. This version addresses the current issues (ERRORs) in CRAN Package Check Results. 
+This is a patch version of a package already on CRAN.
 
-Changes NEWS.md: 
+It fixes the examples failing in the reverse-dependency checks of `ggtime` when suggested packages are not installed. Examples now run only if the suggested packages they need (`fable`, `fable.intermittent`) are available, and the vignette is evaluated only if `fable`, `ggplot2` and `scales` are available.
 
-* Updated dependency from `fable.intermittent`. 
+Changes NEWS.md:
 
-
+* Examples and vignette are now only run when the required suggested packages (`fable`, `fable.intermittent`, `ggplot2`, `scales`) are installed. This fixes failures in CRAN reverse-dependency checks (#12).

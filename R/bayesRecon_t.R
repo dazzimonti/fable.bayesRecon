@@ -35,7 +35,7 @@
 #'   containing reconciled probabilistic forecasts represented as
 #'   sample distributions (\code{\link[distributional]{dist_student_t}}).
 #'   
-#' @examples 
+#' @examplesIf requireNamespace("fable", quietly = TRUE)
 #' library(fable)
 #' library(fabletools)
 #' library(tsibble)
